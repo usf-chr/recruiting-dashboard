@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T20:04:31.476Z",
+  "lastUpdated": "2026-12-19T23:18:36.355Z",
   "summary": {
     "openReqs": 765,
     "avgTimeToFill": 81,
@@ -15284,7 +15284,7 @@
   "stageDuration": {
     "goLiveDate": "2027-01-04",
     "windowDays": 90,
-    "generatedAt": "2026-12-19T20:04:31.488Z",
+    "generatedAt": "2026-12-19T23:18:36.364Z",
     "stages": []
   }
 }
