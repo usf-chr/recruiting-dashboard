@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T21:15:45.878Z",
+  "lastUpdated": "2026-12-23T01:35:56.358Z",
   "summary": {
     "openReqs": 765,
     "avgTimeToFill": 81,
@@ -212,7 +212,7 @@
       "color": "#BA7517",
       "bgLight": "#FAEEDA",
       "bgDark": "#3d2504",
-      "count": 18
+      "count": 21
     },
     {
       "label": "🟢 6–14",
@@ -221,7 +221,7 @@
       "color": "#5E8C2E",
       "bgLight": "#EEF5E4",
       "bgDark": "#1a3309",
-      "count": 29
+      "count": 27
     },
     {
       "label": "🟢 3–5",
@@ -230,7 +230,7 @@
       "color": "#3B6D11",
       "bgLight": "#EAF3DE",
       "bgDark": "#1a3309",
-      "count": 6
+      "count": 5
     },
     {
       "label": "🟢 0–2",
@@ -2448,6 +2448,16 @@
       "status": "Slowing",
       "records": [
         {
+          "title": "Director Strategic Partnerships",
+          "reqId": "44865",
+          "notionUrl": "https://www.notion.so/2899ddf757a08247bf6001df47f5a4ec",
+          "owner": "johncalebrese",
+          "campus": "Tampa",
+          "stage": "Backlog",
+          "agingBand": "🟡 15–30",
+          "department": ""
+        },
+        {
           "title": "Maintenance Technician",
           "reqId": "44886",
           "notionUrl": "https://www.notion.so/08e9ddf757a08208a9e401a138dd6503",
@@ -2608,6 +2618,16 @@
           "department": "790900 - Comparative Medicine"
         },
         {
+          "title": "Student Services Consultant",
+          "reqId": "44628",
+          "notionUrl": "https://www.notion.so/08ac2eaf22984673bed339e0994e5416",
+          "owner": "Aidi",
+          "campus": "Tallahassee",
+          "stage": "Offer Stage",
+          "agingBand": "🟡 15–30",
+          "department": "177500 - Inst For School Comm Partnersh"
+        },
+        {
           "title": "Retirement Coordinator",
           "reqId": "44537",
           "notionUrl": "https://www.notion.so/fd0c2f1c58384bf5a2553b9419053dc0",
@@ -2626,6 +2646,16 @@
           "stage": "Pre-boarding",
           "agingBand": "🟡 15–30",
           "department": "100100 - Office Of The Provost"
+        },
+        {
+          "title": "Cyber Range Analyst",
+          "reqId": "44328",
+          "notionUrl": "https://www.notion.so/caffa76f17ae41179936ab8903c5afc1",
+          "owner": "johncalebrese",
+          "campus": "Tampa",
+          "stage": "HM Review",
+          "agingBand": "🟡 15–30",
+          "department": "391000 - Fl Center For Cybersecurity"
         }
       ]
     },
@@ -2702,16 +2732,6 @@
           "owner": "johncalebrese",
           "campus": "Tampa",
           "stage": "Pre-boarding",
-          "agingBand": "🟢 6–14",
-          "department": ""
-        },
-        {
-          "title": "Director Strategic Partnerships",
-          "reqId": "44865",
-          "notionUrl": "https://www.notion.so/2899ddf757a08247bf6001df47f5a4ec",
-          "owner": "johncalebrese",
-          "campus": "Tampa",
-          "stage": "Backlog",
           "agingBand": "🟢 6–14",
           "department": ""
         },
@@ -2836,6 +2856,16 @@
           "department": "020600 - University Controllers Office"
         },
         {
+          "title": "Program Manager",
+          "reqId": "44597",
+          "notionUrl": "https://www.notion.so/2951837b7f484332a9b39a2b268e1de4",
+          "owner": "Gabriel",
+          "campus": "St. Petersburg",
+          "stage": "Pre-boarding",
+          "agingBand": "🟢 6–14",
+          "department": "510416 - STP Student Outreach and Support"
+        },
+        {
           "title": "Associate VP Athletics Retail Ops",
           "reqId": "44616",
           "notionUrl": "https://www.notion.so/164ebee252834987a6dbe8f9be952fbc",
@@ -2844,16 +2874,6 @@
           "stage": "Interview Stage",
           "agingBand": "🟢 6–14",
           "department": "051000 - Athletic Administration"
-        },
-        {
-          "title": "Student Services Consultant",
-          "reqId": "44628",
-          "notionUrl": "https://www.notion.so/08ac2eaf22984673bed339e0994e5416",
-          "owner": "Aidi",
-          "campus": "Tallahassee",
-          "stage": "Offer Stage",
-          "agingBand": "🟢 6–14",
-          "department": "177500 - Inst For School Comm Partnersh"
         },
         {
           "title": "Financial Aid Assistant",
@@ -2884,16 +2904,6 @@
           "stage": "Pre-boarding",
           "agingBand": "🟢 6–14",
           "department": "043500 - Housing & Residential ED"
-        },
-        {
-          "title": "Cyber Range Analyst",
-          "reqId": "44328",
-          "notionUrl": "https://www.notion.so/caffa76f17ae41179936ab8903c5afc1",
-          "owner": "johncalebrese",
-          "campus": "Tampa",
-          "stage": "HM Review",
-          "agingBand": "🟢 6–14",
-          "department": "391000 - Fl Center For Cybersecurity"
         },
         {
           "title": "Academic Services Administrator",
@@ -2962,16 +2972,6 @@
           "stage": "Offer Stage",
           "agingBand": "🟢 3–5",
           "department": "511413 - STP MCOB Undergraduate Studies"
-        },
-        {
-          "title": "Program Manager",
-          "reqId": "44597",
-          "notionUrl": "https://www.notion.so/2951837b7f484332a9b39a2b268e1de4",
-          "owner": "Gabriel",
-          "campus": "St. Petersburg",
-          "stage": "Pre-boarding",
-          "agingBand": "🟢 3–5",
-          "department": "510416 - STP Student Outreach and Support"
         },
         {
           "title": "Analyst Statistical Data -CUTR",
@@ -3153,61 +3153,61 @@
   "stageMetrics": [
     {
       "label": "Sourcing",
-      "avgDays": 4,
+      "avgDays": 5,
       "count": 1,
       "color": "#3FA7D6"
     },
     {
       "label": "Recruiter Review",
-      "avgDays": 42,
+      "avgDays": 43,
       "count": 104,
       "color": "#006747"
     },
     {
       "label": "HM Review",
-      "avgDays": 67,
+      "avgDays": 68,
       "count": 29,
       "color": "#534AB7"
     },
     {
       "label": "Interview Stage",
-      "avgDays": 29,
+      "avgDays": 30,
       "count": 12,
       "color": "#D4880A"
     },
     {
       "label": "Offer Stage",
-      "avgDays": 32,
+      "avgDays": 33,
       "count": 7,
       "color": "#CFC483"
     },
     {
       "label": "Pre-boarding",
-      "avgDays": 22,
+      "avgDays": 23,
       "count": 15,
       "color": "#5B8FA8"
     },
     {
       "label": "Backlog",
-      "avgDays": 42,
+      "avgDays": 43,
       "count": 130,
       "color": "#888780"
     },
     {
       "label": "Passive Hiring",
-      "avgDays": 6,
+      "avgDays": 7,
       "count": 1,
       "color": "#1B6A9C"
     },
     {
       "label": "Screening",
-      "avgDays": 7,
+      "avgDays": 8,
       "count": 1,
       "color": "#888780"
     },
     {
       "label": "Targeted Hiring",
-      "avgDays": 88,
+      "avgDays": 89,
       "count": 1,
       "color": "#3A5A6A"
     }
@@ -3386,7 +3386,7 @@
       "stage": "Canceled",
       "department": "041500 - Counseling Center",
       "reqType": "Active",
-      "ttf": 333,
+      "ttf": 334,
       "notionUrl": "https://www.notion.so/62b088df4d81447994bcd7e8ccf00a22"
     },
     {
@@ -3430,7 +3430,7 @@
       "stage": "Canceled",
       "department": "047700 - Career & Professional Dev",
       "reqType": "Active",
-      "ttf": 281,
+      "ttf": 282,
       "notionUrl": "https://www.notion.so/38cc22579bda4f159365f3843a6482e3"
     },
     {
@@ -3621,6 +3621,17 @@
       "notionUrl": "https://www.notion.so/3ecc9af2047b4384a489ec6d09a9980f"
     },
     {
+      "title": "AVP Athletic Business Analytic Strat",
+      "reqId": "43428",
+      "owner": "johncalebrese",
+      "campus": "Tampa",
+      "stage": "Failed Search",
+      "department": "051000 - Athletic Administration",
+      "reqType": "Active",
+      "ttf": 224,
+      "notionUrl": "https://www.notion.so/a0239e74bd2a46dbb004af24c7ae0ccb"
+    },
+    {
       "title": "Regulatory Research Support Specialist",
       "reqId": "42952",
       "owner": "Rebecca",
@@ -3630,17 +3641,6 @@
       "reqType": "Evergreen",
       "ttf": 224,
       "notionUrl": "https://www.notion.so/715eff143be0405693129ed771bd9a66"
-    },
-    {
-      "title": "AVP Athletic Business Analytic Strat",
-      "reqId": "43428",
-      "owner": "johncalebrese",
-      "campus": "Tampa",
-      "stage": "Failed Search",
-      "department": "051000 - Athletic Administration",
-      "reqType": "Active",
-      "ttf": 223,
-      "notionUrl": "https://www.notion.so/a0239e74bd2a46dbb004af24c7ae0ccb"
     },
     {
       "title": "Research Scientist",
@@ -3738,7 +3738,7 @@
       "stage": "Hired",
       "department": "171700 - Lang, Lit, EdD, Excep Ed, PE",
       "reqType": "Faculty",
-      "ttf": 197,
+      "ttf": 198,
       "notionUrl": "https://www.notion.so/8303906d44fc41ebb09ec5eba6e2d3e6"
     },
     {
@@ -3837,7 +3837,7 @@
       "stage": "Hired",
       "department": "612800 - Dept Of Otolary",
       "reqType": "Evergreen",
-      "ttf": 174,
+      "ttf": 175,
       "notionUrl": "https://www.notion.so/9d7122807242471cba1b12f8c38af502"
     },
     {
@@ -4545,6 +4545,17 @@
       "notionUrl": "https://www.notion.so/049940b379a34990bbad88c73a5e8916"
     },
     {
+      "title": "Student Assistant/ Equipment Operations-Football",
+      "reqId": "44266",
+      "owner": "johncalebrese",
+      "campus": "Tampa",
+      "stage": "Hired",
+      "department": "051000 - Athletic Administration",
+      "reqType": "Student",
+      "ttf": 120,
+      "notionUrl": "https://www.notion.so/e8a7ccd60e574aa385d3c5169367cd78"
+    },
+    {
       "title": "Graduate Research Asst",
       "reqId": "43748",
       "owner": "Rebecca",
@@ -4600,17 +4611,6 @@
       "notionUrl": "https://www.notion.so/78c847ff5fc64544859bc7a6695f9bf4"
     },
     {
-      "title": "Student Assistant/ Equipment Operations-Football",
-      "reqId": "44266",
-      "owner": "johncalebrese",
-      "campus": "Tampa",
-      "stage": "Hired",
-      "department": "051000 - Athletic Administration",
-      "reqType": "Student",
-      "ttf": 119,
-      "notionUrl": "https://www.notion.so/e8a7ccd60e574aa385d3c5169367cd78"
-    },
-    {
       "title": "Student-Centered Instructional Specialist",
       "reqId": "42206",
       "owner": "Gabriel",
@@ -4633,6 +4633,17 @@
       "notionUrl": "https://www.notion.so/d0fe09e855ce457699b707cc2e190d7a"
     },
     {
+      "title": "Student Assistant/Sports Medicine",
+      "reqId": "44288",
+      "owner": "johncalebrese",
+      "campus": "Tampa",
+      "stage": "Hired",
+      "department": "051000 - Athletic Administration",
+      "reqType": "Student",
+      "ttf": 117,
+      "notionUrl": "https://www.notion.so/f20d8c4622024d9ba02b0557a060bda9"
+    },
+    {
       "title": "OPS / Temporary Marine Engineer",
       "reqId": "44180",
       "owner": "Gabriel",
@@ -4653,17 +4664,6 @@
       "reqType": "Active",
       "ttf": 117,
       "notionUrl": "https://www.notion.so/404951cb83f2471f92d4eb3f500b5ddc"
-    },
-    {
-      "title": "Student Assistant/Sports Medicine",
-      "reqId": "44288",
-      "owner": "johncalebrese",
-      "campus": "Tampa",
-      "stage": "Hired",
-      "department": "051000 - Athletic Administration",
-      "reqType": "Student",
-      "ttf": 116,
-      "notionUrl": "https://www.notion.so/f20d8c4622024d9ba02b0557a060bda9"
     },
     {
       "title": "Safety and Compliance Officer - Engineering",
@@ -5062,6 +5062,17 @@
       "notionUrl": "https://www.notion.so/41d5acfe85d24ae7bf2a0cde407e57fc"
     },
     {
+      "title": "Clinical Research Coordin",
+      "reqId": "44359",
+      "owner": "Rebecca",
+      "campus": "USF Health",
+      "stage": "Hired",
+      "department": "612500 - Dept Of Neurol",
+      "reqType": "Passive",
+      "ttf": 103,
+      "notionUrl": "https://www.notion.so/26784c2d0a554b318c5646de9895466c"
+    },
+    {
       "title": "Industry Connections Development Intern (Student Assistant - FWS)",
       "reqId": "44205",
       "owner": "johncalebrese",
@@ -5148,17 +5159,6 @@
       "reqType": "Active",
       "ttf": 103,
       "notionUrl": "https://www.notion.so/36a2fba1a84a4af88e7382e498296ab7"
-    },
-    {
-      "title": "Clinical Research Coordin",
-      "reqId": "44359",
-      "owner": "Rebecca",
-      "campus": "USF Health",
-      "stage": "Hired",
-      "department": "612500 - Dept Of Neurol",
-      "reqType": "Passive",
-      "ttf": 102,
-      "notionUrl": "https://www.notion.so/26784c2d0a554b318c5646de9895466c"
     },
     {
       "title": "Assistant Coach - Womens Tennis",
@@ -12490,43 +12490,43 @@
       "stageMetrics": [
         {
           "label": "Recruiter Review",
-          "avgDays": 57,
+          "avgDays": 58,
           "count": 19,
           "color": "#006747"
         },
         {
           "label": "HM Review",
-          "avgDays": 86,
+          "avgDays": 87,
           "count": 19,
           "color": "#534AB7"
         },
         {
           "label": "Interview Stage",
-          "avgDays": 49,
+          "avgDays": 50,
           "count": 2,
           "color": "#D4880A"
         },
         {
           "label": "Offer Stage",
-          "avgDays": 57,
+          "avgDays": 58,
           "count": 2,
           "color": "#CFC483"
         },
         {
           "label": "Pre-boarding",
-          "avgDays": 28,
+          "avgDays": 29,
           "count": 2,
           "color": "#5B8FA8"
         },
         {
           "label": "Backlog",
-          "avgDays": 29,
+          "avgDays": 30,
           "count": 29,
           "color": "#888780"
         },
         {
           "label": "Targeted Hiring",
-          "avgDays": 88,
+          "avgDays": 89,
           "count": 1,
           "color": "#3A5A6A"
         }
@@ -12826,6 +12826,16 @@
           "status": "Slowing",
           "records": [
             {
+              "title": "Director Strategic Partnerships",
+              "reqId": "44865",
+              "notionUrl": "https://www.notion.so/2899ddf757a08247bf6001df47f5a4ec",
+              "owner": "johncalebrese",
+              "campus": "Tampa",
+              "stage": "Backlog",
+              "agingBand": "🟡 15–30",
+              "department": ""
+            },
+            {
               "title": "Statistical Data Analyst",
               "reqId": "44775",
               "notionUrl": "https://www.notion.so/28f9ddf757a0835e95be8151a8bdc24b",
@@ -12844,6 +12854,16 @@
               "stage": "Pre-boarding",
               "agingBand": "🟡 15–30",
               "department": "100100 - Office Of The Provost"
+            },
+            {
+              "title": "Cyber Range Analyst",
+              "reqId": "44328",
+              "notionUrl": "https://www.notion.so/caffa76f17ae41179936ab8903c5afc1",
+              "owner": "johncalebrese",
+              "campus": "Tampa",
+              "stage": "HM Review",
+              "agingBand": "🟡 15–30",
+              "department": "391000 - Fl Center For Cybersecurity"
             }
           ]
         },
@@ -12870,16 +12890,6 @@
               "owner": "johncalebrese",
               "campus": "Tampa",
               "stage": "Pre-boarding",
-              "agingBand": "🟢 6–14",
-              "department": ""
-            },
-            {
-              "title": "Director Strategic Partnerships",
-              "reqId": "44865",
-              "notionUrl": "https://www.notion.so/2899ddf757a08247bf6001df47f5a4ec",
-              "owner": "johncalebrese",
-              "campus": "Tampa",
-              "stage": "Backlog",
               "agingBand": "🟢 6–14",
               "department": ""
             },
@@ -12974,16 +12984,6 @@
               "department": "043500 - Housing & Residential ED"
             },
             {
-              "title": "Cyber Range Analyst",
-              "reqId": "44328",
-              "notionUrl": "https://www.notion.so/caffa76f17ae41179936ab8903c5afc1",
-              "owner": "johncalebrese",
-              "campus": "Tampa",
-              "stage": "HM Review",
-              "agingBand": "🟢 6–14",
-              "department": "391000 - Fl Center For Cybersecurity"
-            },
-            {
               "title": "Licensed Practical Nurse",
               "reqId": "43376",
               "notionUrl": "https://www.notion.so/85e973beb60d4bb2a52f0592f63cf61e",
@@ -13023,43 +13023,43 @@
       "stageMetrics": [
         {
           "label": "Recruiter Review",
-          "avgDays": 32,
+          "avgDays": 33,
           "count": 2,
           "color": "#006747"
         },
         {
           "label": "HM Review",
-          "avgDays": 10,
+          "avgDays": 11,
           "count": 2,
           "color": "#534AB7"
         },
         {
           "label": "Interview Stage",
-          "avgDays": 8,
+          "avgDays": 9,
           "count": 5,
           "color": "#D4880A"
         },
         {
           "label": "Offer Stage",
-          "avgDays": 11,
+          "avgDays": 12,
           "count": 1,
           "color": "#CFC483"
         },
         {
           "label": "Pre-boarding",
-          "avgDays": 21,
+          "avgDays": 22,
           "count": 8,
           "color": "#5B8FA8"
         },
         {
           "label": "Backlog",
-          "avgDays": 14,
+          "avgDays": 15,
           "count": 1,
           "color": "#888780"
         },
         {
           "label": "Passive Hiring",
-          "avgDays": 6,
+          "avgDays": 7,
           "count": 1,
           "color": "#1B6A9C"
         }
@@ -13133,7 +13133,7 @@
           "color": "#BA7517",
           "bgLight": "#FAEEDA",
           "bgDark": "#3d2504",
-          "count": 2
+          "count": 4
         },
         {
           "label": "🟢 6–14",
@@ -13142,7 +13142,7 @@
           "color": "#5E8C2E",
           "bgLight": "#EEF5E4",
           "bgDark": "#1a3309",
-          "count": 15
+          "count": 13
         },
         {
           "label": "🟢 3–5",
@@ -13414,6 +13414,16 @@
               "stage": "HM Review",
               "agingBand": "🟢 6–14",
               "department": "140100 - College Business Admin Dean"
+            },
+            {
+              "title": "Program Manager",
+              "reqId": "44597",
+              "notionUrl": "https://www.notion.so/2951837b7f484332a9b39a2b268e1de4",
+              "owner": "Gabriel",
+              "campus": "St. Petersburg",
+              "stage": "Pre-boarding",
+              "agingBand": "🟢 6–14",
+              "department": "510416 - STP Student Outreach and Support"
             }
           ]
         },
@@ -13454,16 +13464,6 @@
               "department": "511413 - STP MCOB Undergraduate Studies"
             },
             {
-              "title": "Program Manager",
-              "reqId": "44597",
-              "notionUrl": "https://www.notion.so/2951837b7f484332a9b39a2b268e1de4",
-              "owner": "Gabriel",
-              "campus": "St. Petersburg",
-              "stage": "Pre-boarding",
-              "agingBand": "🟢 3–5",
-              "department": "510416 - STP Student Outreach and Support"
-            },
-            {
               "title": "Analyst Statistical Data -CUTR",
               "reqId": "44529",
               "notionUrl": "https://www.notion.so/238dafc2df194fb487cd960c2f1ca4b7",
@@ -13496,43 +13496,43 @@
       "stageMetrics": [
         {
           "label": "Sourcing",
-          "avgDays": 4,
+          "avgDays": 5,
           "count": 1,
           "color": "#3FA7D6"
         },
         {
           "label": "Recruiter Review",
-          "avgDays": 12,
+          "avgDays": 13,
           "count": 6,
           "color": "#006747"
         },
         {
           "label": "HM Review",
-          "avgDays": 7,
+          "avgDays": 8,
           "count": 1,
           "color": "#534AB7"
         },
         {
           "label": "Interview Stage",
-          "avgDays": 8,
+          "avgDays": 9,
           "count": 1,
           "color": "#D4880A"
         },
         {
           "label": "Offer Stage",
-          "avgDays": 4,
+          "avgDays": 5,
           "count": 1,
           "color": "#CFC483"
         },
         {
           "label": "Pre-boarding",
-          "avgDays": 4,
+          "avgDays": 5,
           "count": 4,
           "color": "#5B8FA8"
         },
         {
           "label": "Screening",
-          "avgDays": 7,
+          "avgDays": 8,
           "count": 1,
           "color": "#888780"
         }
@@ -13625,7 +13625,7 @@
           "color": "#5E8C2E",
           "bgLight": "#EEF5E4",
           "bgDark": "#1a3309",
-          "count": 7
+          "count": 8
         },
         {
           "label": "🟢 3–5",
@@ -13634,7 +13634,7 @@
           "color": "#3B6D11",
           "bgLight": "#EAF3DE",
           "bgDark": "#1a3309",
-          "count": 6
+          "count": 5
         },
         {
           "label": "🟢 0–2",
@@ -14227,25 +14227,25 @@
       "stageMetrics": [
         {
           "label": "Recruiter Review",
-          "avgDays": 90,
+          "avgDays": 91,
           "count": 1,
           "color": "#006747"
         },
         {
           "label": "Interview Stage",
-          "avgDays": 49,
+          "avgDays": 50,
           "count": 1,
           "color": "#D4880A"
         },
         {
           "label": "Pre-boarding",
-          "avgDays": 85,
+          "avgDays": 86,
           "count": 1,
           "color": "#5B8FA8"
         },
         {
           "label": "Backlog",
-          "avgDays": 56,
+          "avgDays": 57,
           "count": 45,
           "color": "#888780"
         }
@@ -14943,6 +14943,16 @@
               "stage": "Backlog",
               "agingBand": "🟡 15–30",
               "department": "790900 - Comparative Medicine"
+            },
+            {
+              "title": "Student Services Consultant",
+              "reqId": "44628",
+              "notionUrl": "https://www.notion.so/08ac2eaf22984673bed339e0994e5416",
+              "owner": "Aidi",
+              "campus": "Tallahassee",
+              "stage": "Offer Stage",
+              "agingBand": "🟡 15–30",
+              "department": "177500 - Inst For School Comm Partnersh"
             }
           ]
         },
@@ -15003,16 +15013,6 @@
               "department": "400100 - Univ Lib Deans Office"
             },
             {
-              "title": "Student Services Consultant",
-              "reqId": "44628",
-              "notionUrl": "https://www.notion.so/08ac2eaf22984673bed339e0994e5416",
-              "owner": "Aidi",
-              "campus": "Tallahassee",
-              "stage": "Offer Stage",
-              "agingBand": "🟢 6–14",
-              "department": "177500 - Inst For School Comm Partnersh"
-            },
-            {
               "title": "Academic Services Administrator",
               "reqId": "43996",
               "notionUrl": "https://www.notion.so/e96fcdac40284d30a2d6e8ba514c415f",
@@ -15042,31 +15042,31 @@
       "stageMetrics": [
         {
           "label": "Recruiter Review",
-          "avgDays": 36,
+          "avgDays": 37,
           "count": 16,
           "color": "#006747"
         },
         {
           "label": "HM Review",
-          "avgDays": 40,
+          "avgDays": 41,
           "count": 7,
           "color": "#534AB7"
         },
         {
           "label": "Interview Stage",
-          "avgDays": 50,
+          "avgDays": 51,
           "count": 3,
           "color": "#D4880A"
         },
         {
           "label": "Offer Stage",
-          "avgDays": 32,
+          "avgDays": 33,
           "count": 3,
           "color": "#CFC483"
         },
         {
           "label": "Backlog",
-          "avgDays": 31,
+          "avgDays": 32,
           "count": 24,
           "color": "#888780"
         }
@@ -15135,7 +15135,7 @@
           "color": "#BA7517",
           "bgLight": "#FAEEDA",
           "bgDark": "#3d2504",
-          "count": 13
+          "count": 14
         },
         {
           "label": "🟢 6–14",
@@ -15144,7 +15144,7 @@
           "color": "#5E8C2E",
           "bgLight": "#EEF5E4",
           "bgDark": "#1a3309",
-          "count": 7
+          "count": 6
         },
         {
           "label": "🟢 3–5",
@@ -15280,7 +15280,7 @@
   "stageDuration": {
     "goLiveDate": "2027-01-04",
     "windowDays": 90,
-    "generatedAt": "2026-12-22T21:15:45.891Z",
+    "generatedAt": "2026-12-23T01:35:56.367Z",
     "stages": []
   }
 }
