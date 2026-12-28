@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T21:17:01.318Z",
+  "lastUpdated": "2026-12-28T01:29:56.324Z",
   "summary": {
     "openReqs": 765,
     "avgTimeToFill": 81,
@@ -3152,61 +3152,61 @@
   "stageMetrics": [
     {
       "label": "Sourcing",
-      "avgDays": 9,
+      "avgDays": 10,
       "count": 1,
       "color": "#3FA7D6"
     },
     {
       "label": "Recruiter Review",
-      "avgDays": 47,
+      "avgDays": 48,
       "count": 104,
       "color": "#006747"
     },
     {
       "label": "HM Review",
-      "avgDays": 72,
+      "avgDays": 73,
       "count": 29,
       "color": "#534AB7"
     },
     {
       "label": "Interview Stage",
-      "avgDays": 34,
+      "avgDays": 35,
       "count": 12,
       "color": "#D4880A"
     },
     {
       "label": "Offer Stage",
-      "avgDays": 37,
+      "avgDays": 38,
       "count": 7,
       "color": "#CFC483"
     },
     {
       "label": "Pre-boarding",
-      "avgDays": 27,
+      "avgDays": 28,
       "count": 15,
       "color": "#5B8FA8"
     },
     {
       "label": "Backlog",
-      "avgDays": 47,
+      "avgDays": 48,
       "count": 130,
       "color": "#888780"
     },
     {
       "label": "Passive Hiring",
-      "avgDays": 11,
+      "avgDays": 12,
       "count": 1,
       "color": "#1B6A9C"
     },
     {
       "label": "Screening",
-      "avgDays": 12,
+      "avgDays": 13,
       "count": 1,
       "color": "#888780"
     },
     {
       "label": "Targeted Hiring",
-      "avgDays": 93,
+      "avgDays": 94,
       "count": 1,
       "color": "#3A5A6A"
     }
@@ -3385,7 +3385,7 @@
       "stage": "Canceled",
       "department": "041500 - Counseling Center",
       "reqType": "Active",
-      "ttf": 338,
+      "ttf": 339,
       "notionUrl": "https://www.notion.so/62b088df4d81447994bcd7e8ccf00a22"
     },
     {
@@ -3418,7 +3418,7 @@
       "stage": "Canceled",
       "department": "047700 - Career & Professional Dev",
       "reqType": "Active",
-      "ttf": 286,
+      "ttf": 287,
       "notionUrl": "https://www.notion.so/38cc22579bda4f159365f3843a6482e3"
     },
     {
@@ -3605,7 +3605,7 @@
       "stage": "Failed Search",
       "department": "051000 - Athletic Administration",
       "reqType": "Active",
-      "ttf": 228,
+      "ttf": 229,
       "notionUrl": "https://www.notion.so/a0239e74bd2a46dbb004af24c7ae0ccb"
     },
     {
@@ -3697,6 +3697,17 @@
       "notionUrl": "https://www.notion.so/40207259158b465588fac3ea4a5eba6c"
     },
     {
+      "title": "Visiting Assistant Professor of Instruction (Physical Education)",
+      "reqId": "43659",
+      "owner": "Aidi",
+      "campus": "Tampa",
+      "stage": "Hired",
+      "department": "171700 - Lang, Lit, EdD, Excep Ed, PE",
+      "reqType": "Faculty",
+      "ttf": 203,
+      "notionUrl": "https://www.notion.so/8303906d44fc41ebb09ec5eba6e2d3e6"
+    },
+    {
       "title": "Licensed Human Services Practitioner",
       "reqId": "42397",
       "owner": "johncalebrese",
@@ -3706,17 +3717,6 @@
       "reqType": "Active",
       "ttf": 203,
       "notionUrl": "https://www.notion.so/f7f7c7c0f7764184a29a13a1317ed71e"
-    },
-    {
-      "title": "Visiting Assistant Professor of Instruction (Physical Education)",
-      "reqId": "43659",
-      "owner": "Aidi",
-      "campus": "Tampa",
-      "stage": "Hired",
-      "department": "171700 - Lang, Lit, EdD, Excep Ed, PE",
-      "reqType": "Faculty",
-      "ttf": 202,
-      "notionUrl": "https://www.notion.so/8303906d44fc41ebb09ec5eba6e2d3e6"
     },
     {
       "title": "Standardized Patient",
@@ -3774,6 +3774,17 @@
       "notionUrl": "https://www.notion.so/d7b75a0a34544b509b86fbb68211eaa6"
     },
     {
+      "title": "AI Healthcare Engineer",
+      "reqId": "43891",
+      "owner": "Rebecca",
+      "campus": "Tampa",
+      "stage": "Hired",
+      "department": "612800 - Dept Of Otolary",
+      "reqType": "Evergreen",
+      "ttf": 180,
+      "notionUrl": "https://www.notion.so/9d7122807242471cba1b12f8c38af502"
+    },
+    {
       "title": "Healthcare Risk Manager",
       "reqId": "42668",
       "owner": "Rebecca",
@@ -3794,17 +3805,6 @@
       "reqType": "Active",
       "ttf": 180,
       "notionUrl": "https://www.notion.so/2bf42d2d24e746ab97490c6c3f2f83fd"
-    },
-    {
-      "title": "AI Healthcare Engineer",
-      "reqId": "43891",
-      "owner": "Rebecca",
-      "campus": "Tampa",
-      "stage": "Hired",
-      "department": "612800 - Dept Of Otolary",
-      "reqType": "Evergreen",
-      "ttf": 179,
-      "notionUrl": "https://www.notion.so/9d7122807242471cba1b12f8c38af502"
     },
     {
       "title": "Postdoctoral Scholar Research",
@@ -4478,6 +4478,17 @@
       "notionUrl": "https://www.notion.so/2ec59391fac949e2a96ceba67d1caed1"
     },
     {
+      "title": "Student Assistant/ Equipment Operations-Football",
+      "reqId": "44266",
+      "owner": "johncalebrese",
+      "campus": "Tampa",
+      "stage": "Hired",
+      "department": "051000 - Athletic Administration",
+      "reqType": "Student",
+      "ttf": 125,
+      "notionUrl": "https://www.notion.so/e8a7ccd60e574aa385d3c5169367cd78"
+    },
+    {
       "title": "Career Peer Intern (Student Assistant - FWS)",
       "reqId": "44035",
       "owner": "johncalebrese",
@@ -4498,17 +4509,6 @@
       "reqType": "Active",
       "ttf": 125,
       "notionUrl": "https://www.notion.so/4015be9957c14212b1cd7bb714981168"
-    },
-    {
-      "title": "Student Assistant/ Equipment Operations-Football",
-      "reqId": "44266",
-      "owner": "johncalebrese",
-      "campus": "Tampa",
-      "stage": "Hired",
-      "department": "051000 - Athletic Administration",
-      "reqType": "Student",
-      "ttf": 124,
-      "notionUrl": "https://www.notion.so/e8a7ccd60e574aa385d3c5169367cd78"
     },
     {
       "title": "Operations Manager",
@@ -4533,6 +4533,17 @@
       "notionUrl": "https://www.notion.so/bb9e7e100721498cbe1db7a16ca7c4bd"
     },
     {
+      "title": "Student Assistant/Sports Medicine",
+      "reqId": "44288",
+      "owner": "johncalebrese",
+      "campus": "Tampa",
+      "stage": "Hired",
+      "department": "051000 - Athletic Administration",
+      "reqType": "Student",
+      "ttf": 122,
+      "notionUrl": "https://www.notion.so/f20d8c4622024d9ba02b0557a060bda9"
+    },
+    {
       "title": "Career Coach",
       "reqId": "43724",
       "owner": "johncalebrese",
@@ -4542,17 +4553,6 @@
       "reqType": "Passive",
       "ttf": 122,
       "notionUrl": "https://www.notion.so/5e9d385e283c4133af129ca80cdf3388"
-    },
-    {
-      "title": "Student Assistant/Sports Medicine",
-      "reqId": "44288",
-      "owner": "johncalebrese",
-      "campus": "Tampa",
-      "stage": "Hired",
-      "department": "051000 - Athletic Administration",
-      "reqType": "Student",
-      "ttf": 121,
-      "notionUrl": "https://www.notion.so/f20d8c4622024d9ba02b0557a060bda9"
     },
     {
       "title": "Financial Aid Assistant",
@@ -4929,6 +4929,17 @@
       "notionUrl": "https://www.notion.so/896cb07f506a4bdba773a03ab4759934"
     },
     {
+      "title": "Clinical Research Coordin",
+      "reqId": "44359",
+      "owner": "Rebecca",
+      "campus": "USF Health",
+      "stage": "Hired",
+      "department": "612500 - Dept Of Neurol",
+      "reqType": "Passive",
+      "ttf": 108,
+      "notionUrl": "https://www.notion.so/26784c2d0a554b318c5646de9895466c"
+    },
+    {
       "title": "Research Project Manager II",
       "reqId": "43454",
       "owner": "Tameka Porter",
@@ -4949,17 +4960,6 @@
       "reqType": "Active",
       "ttf": 108,
       "notionUrl": "https://www.notion.so/7ac018ef417142209c58244b1064e9ec"
-    },
-    {
-      "title": "Clinical Research Coordin",
-      "reqId": "44359",
-      "owner": "Rebecca",
-      "campus": "USF Health",
-      "stage": "Hired",
-      "department": "612500 - Dept Of Neurol",
-      "reqType": "Passive",
-      "ttf": 107,
-      "notionUrl": "https://www.notion.so/26784c2d0a554b318c5646de9895466c"
     },
     {
       "title": "Lacation Consultant",
@@ -12489,43 +12489,43 @@
       "stageMetrics": [
         {
           "label": "Recruiter Review",
-          "avgDays": 62,
+          "avgDays": 63,
           "count": 19,
           "color": "#006747"
         },
         {
           "label": "HM Review",
-          "avgDays": 91,
+          "avgDays": 92,
           "count": 19,
           "color": "#534AB7"
         },
         {
           "label": "Interview Stage",
-          "avgDays": 54,
+          "avgDays": 55,
           "count": 2,
           "color": "#D4880A"
         },
         {
           "label": "Offer Stage",
-          "avgDays": 62,
+          "avgDays": 63,
           "count": 2,
           "color": "#CFC483"
         },
         {
           "label": "Pre-boarding",
-          "avgDays": 33,
+          "avgDays": 34,
           "count": 2,
           "color": "#5B8FA8"
         },
         {
           "label": "Backlog",
-          "avgDays": 34,
+          "avgDays": 35,
           "count": 29,
           "color": "#888780"
         },
         {
           "label": "Targeted Hiring",
-          "avgDays": 93,
+          "avgDays": 94,
           "count": 1,
           "color": "#3A5A6A"
         }
@@ -13022,43 +13022,43 @@
       "stageMetrics": [
         {
           "label": "Recruiter Review",
-          "avgDays": 37,
+          "avgDays": 38,
           "count": 2,
           "color": "#006747"
         },
         {
           "label": "HM Review",
-          "avgDays": 15,
+          "avgDays": 16,
           "count": 2,
           "color": "#534AB7"
         },
         {
           "label": "Interview Stage",
-          "avgDays": 13,
+          "avgDays": 14,
           "count": 5,
           "color": "#D4880A"
         },
         {
           "label": "Offer Stage",
-          "avgDays": 16,
+          "avgDays": 17,
           "count": 1,
           "color": "#CFC483"
         },
         {
           "label": "Pre-boarding",
-          "avgDays": 26,
+          "avgDays": 27,
           "count": 8,
           "color": "#5B8FA8"
         },
         {
           "label": "Backlog",
-          "avgDays": 19,
+          "avgDays": 20,
           "count": 1,
           "color": "#888780"
         },
         {
           "label": "Passive Hiring",
-          "avgDays": 11,
+          "avgDays": 12,
           "count": 1,
           "color": "#1B6A9C"
         }
@@ -13494,43 +13494,43 @@
       "stageMetrics": [
         {
           "label": "Sourcing",
-          "avgDays": 9,
+          "avgDays": 10,
           "count": 1,
           "color": "#3FA7D6"
         },
         {
           "label": "Recruiter Review",
-          "avgDays": 17,
+          "avgDays": 18,
           "count": 6,
           "color": "#006747"
         },
         {
           "label": "HM Review",
-          "avgDays": 12,
+          "avgDays": 13,
           "count": 1,
           "color": "#534AB7"
         },
         {
           "label": "Interview Stage",
-          "avgDays": 13,
+          "avgDays": 14,
           "count": 1,
           "color": "#D4880A"
         },
         {
           "label": "Offer Stage",
-          "avgDays": 9,
+          "avgDays": 10,
           "count": 1,
           "color": "#CFC483"
         },
         {
           "label": "Pre-boarding",
-          "avgDays": 9,
+          "avgDays": 10,
           "count": 4,
           "color": "#5B8FA8"
         },
         {
           "label": "Screening",
-          "avgDays": 12,
+          "avgDays": 13,
           "count": 1,
           "color": "#888780"
         }
@@ -14225,25 +14225,25 @@
       "stageMetrics": [
         {
           "label": "Recruiter Review",
-          "avgDays": 95,
+          "avgDays": 96,
           "count": 1,
           "color": "#006747"
         },
         {
           "label": "Interview Stage",
-          "avgDays": 54,
+          "avgDays": 55,
           "count": 1,
           "color": "#D4880A"
         },
         {
           "label": "Pre-boarding",
-          "avgDays": 90,
+          "avgDays": 91,
           "count": 1,
           "color": "#5B8FA8"
         },
         {
           "label": "Backlog",
-          "avgDays": 61,
+          "avgDays": 62,
           "count": 45,
           "color": "#888780"
         }
@@ -15040,31 +15040,31 @@
       "stageMetrics": [
         {
           "label": "Recruiter Review",
-          "avgDays": 41,
+          "avgDays": 42,
           "count": 16,
           "color": "#006747"
         },
         {
           "label": "HM Review",
-          "avgDays": 45,
+          "avgDays": 46,
           "count": 7,
           "color": "#534AB7"
         },
         {
           "label": "Interview Stage",
-          "avgDays": 55,
+          "avgDays": 56,
           "count": 3,
           "color": "#D4880A"
         },
         {
           "label": "Offer Stage",
-          "avgDays": 37,
+          "avgDays": 38,
           "count": 3,
           "color": "#CFC483"
         },
         {
           "label": "Backlog",
-          "avgDays": 36,
+          "avgDays": 37,
           "count": 24,
           "color": "#888780"
         }
@@ -15278,7 +15278,7 @@
   "stageDuration": {
     "goLiveDate": "2027-01-04",
     "windowDays": 90,
-    "generatedAt": "2026-12-27T21:17:01.332Z",
+    "generatedAt": "2026-12-28T01:29:56.334Z",
     "stages": []
   }
 }
